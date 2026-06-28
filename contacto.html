@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deaku Cafe | Reservations &amp; Contact</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#e5e2e1",
+                        "outline": "#9b8f82",
+                        "secondary-fixed-dim": "#c9c6c5",
+                        "on-secondary-fixed-variant": "#474646",
+                        "secondary": "#c9c6c5",
+                        "tertiary-fixed-dim": "#c9c6c2",
+                        "on-error": "#690005",
+                        "secondary-container": "#4a4949",
+                        "on-surface": "#e5e2e1",
+                        "on-surface-variant": "#d2c4b7",
+                        "primary": "#eabf8d",
+                        "on-tertiary-container": "#383835",
+                        "outline-variant": "#4f453b",
+                        "surface-container": "#20201f",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary": "#c9c6c2",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-container": "#bab8b7",
+                        "surface-tint": "#eabf8d",
+                        "on-primary-container": "#4d320c",
+                        "inverse-on-surface": "#313030",
+                        "surface-dim": "#131313",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "primary-container": "#c19a6b",
+                        "on-primary": "#442b06",
+                        "surface": "#131313",
+                        "on-primary-fixed": "#2a1700",
+                        "inverse-primary": "#78582f",
+                        "surface-container-highest": "#353535",
+                        "surface-bright": "#393939",
+                        "primary-fixed-dim": "#eabf8d",
+                        "on-tertiary": "#31302d",
+                        "on-primary-fixed-variant": "#5e411a",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "primary-fixed": "#ffddb7",
+                        "tertiary-fixed": "#e5e2dd",
+                        "on-secondary": "#313030",
+                        "on-background": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary-fixed": "#1c1c19",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#353535",
+                        "tertiary-container": "#a3a19c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "20px",
+                        "section-gap": "120px",
+                        "stack-md": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Manrope"],
+                        "headline-xl-mobile": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "label-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(14, 14, 14, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(234, 191, 141, 0.1);
+        }
+        .inner-glow {
+            box-shadow: inset 0 1px 1px rgba(234, 191, 141, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #eabf8d !important;
+            box-shadow: 0 4px 12px -4px rgba(234, 191, 141, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-transparent backdrop-blur-md dark:bg-background/80">
+<div class="text-headline-sm font-headline-sm font-bold text-on-surface">Deaku</div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="menu.html">Menu</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="nosotros.html">Our Story</a>
+<a class="text-label-md font-label-md text-primary border-b border-primary pb-1" href="contacto.html">Contact</a>
+</div>
+<a class="px-6 py-2 border border-primary text-primary font-label-md text-label-md transition-all duration-300 hover:bg-primary/10 hover:shadow-[0_0_15px_rgba(234,191,141,0.3)] active:scale-95" href="contacto.html">
+            Reservations
+        </a>
+</nav>
+<main class="pt-32 pb-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+
+<header class="mb-section-gap text-center md:text-left">
+<span class="text-label-md font-label-md text-primary tracking-[0.2em] mb-4 block">BOOK AN EXPERIENCE</span>
+<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl mb-6">Securing Your Stillness</h1>
+<p class="text-on-surface-variant max-w-2xl text-body-lg font-body-lg">Join us in our sanctuary of sensory delight. Whether it's a morning espresso or an evening of quiet reflection, we welcome you to the Deaku experience.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+<div class="lg:col-span-7">
+<section class="glass-panel p-8 md:p-12 inner-glow rounded-lg relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl">event_seat</span>
+</div>
+<h2 class="text-headline-md font-headline-md mb-stack-lg text-primary">Make a Reservation</h2>
+<form id="reservationForm" class="space-y-8" method="post" action="#" novalidate>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<div class="flex flex-col gap-2">
+<label class="text-label-md font-label-md text-outline" for="name">FULL NAME</label>
+<input name="name" class="bg-transparent border-0 border-b border-outline-variant/30 py-3 text-body-md focus:ring-0 placeholder:text-on-surface-variant/30 transition-all" id="name" placeholder="Elias Thorne" type="text" required aria-required="true" aria-label="Full name"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-md font-label-md text-outline" for="email">EMAIL ADDRESS</label>
+<input name="email" class="bg-transparent border-0 border-b border-outline-variant/30 py-3 text-body-md focus:ring-0 placeholder:text-on-surface-variant/30 transition-all" id="email" placeholder="elias@example.com" type="email" required aria-required="true" aria-label="Email address"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<div class="flex flex-col gap-2">
+<label class="text-label-md font-label-md text-outline" for="date">PREFERRED DATE</label>
+<input name="date" class="bg-transparent border-0 border-b border-outline-variant/30 py-3 text-body-md focus:ring-0 text-on-surface-variant transition-all" id="date" type="date" required aria-required="true" aria-label="Preferred date"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-md font-label-md text-outline" for="time">TIME SLOT</label>
+<select name="time" class="bg-transparent border-0 border-b border-outline-variant/30 py-3 text-body-md focus:ring-0 text-on-surface-variant transition-all appearance-none" id="time" required aria-required="true" aria-label="Time slot">
+<option value="08:00">08:00 AM</option>
+<option value="10:30">10:30 AM</option>
+<option value="13:00">01:00 PM</option>
+<option value="16:30">04:30 PM</option>
+<option value="19:00">07:00 PM</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-md font-label-md text-outline" for="guests">NUMBER OF GUESTS</label>
+<select name="guests" class="bg-transparent border-0 border-b border-outline-variant/30 py-3 text-body-md focus:ring-0 text-on-surface-variant transition-all appearance-none" id="guests" required aria-required="true" aria-label="Number of guests">
+<option value="1">1 Guest</option>
+<option value="2">2 Guests</option>
+<option value="4">4 Guests</option>
+<option value="6">6+ Guests</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-label-md font-label-md text-outline" for="notes">SPECIAL REQUESTS</label>
+<textarea name="notes" class="bg-transparent border-0 border-b border-outline-variant/30 py-3 text-body-md focus:ring-0 placeholder:text-on-surface-variant/30 transition-all resize-none" id="notes" placeholder="Dietary requirements or special occasions..." rows="3" aria-label="Special requests"></textarea>
+</div>
+<div id="formMessage" class="hidden p-4 mb-4 rounded-md text-on-primary bg-primary/90 text-center">Reservation confirmed. Thank you!</div>
+<div class="pt-4">
+<button id="submitBtn" class="w-full md:w-auto px-12 py-4 bg-transparent border border-primary text-primary font-label-md text-label-md tracking-widest transition-all duration-300 hover:bg-primary hover:text-on-primary hover:shadow-[0_10px_30px_-10px_rgba(234,191,141,0.5)]" type="submit">
+                                                                        CONFIRM RESERVATION
+                                                                </button>
+</div>
+</form>
+
+<script>
+document.getElementById('reservationForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var form = e.target;
+    if (!form.checkValidity()){
+        form.reportValidity();
+        return;
+    }
+    var msg = document.getElementById('formMessage');
+    msg.classList.remove('hidden');
+    setTimeout(function(){
+        msg.classList.add('hidden');
+    }, 4000);
+    form.reset();
+});
+</script>
+</section>
+</div>
+
+<div class="lg:col-span-5 flex flex-col gap-8">
+
+<section class="glass-panel p-8 inner-glow rounded-lg">
+<h3 class="text-headline-sm font-headline-sm mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">schedule</span>
+                            Operating Hours
+                        </h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+<span class="text-on-surface-variant">Monday — Friday</span>
+<span class="font-medium text-on-surface">07:00 — 22:00</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+<span class="text-on-surface-variant">Saturday</span>
+<span class="font-medium text-on-surface">08:00 — 23:00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Sunday</span>
+<span class="font-medium text-on-surface">09:00 — 21:00</span>
+</div>
+</div>
+</section>
+
+<section class="glass-panel p-8 inner-glow rounded-lg flex-1">
+<h3 class="text-headline-sm font-headline-sm mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">contact_support</span>
+                            Our Location
+                        </h3>
+<div class="space-y-8 mb-10">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-outline shrink-0">location_on</span>
+<div>
+<p class="text-label-md font-label-md text-primary mb-1 uppercase tracking-tighter">ADDRESS</p>
+<address class="not-italic text-on-surface-variant font-body-md">
+                                        42 Obsidian Avenue, Artisan District<br/>
+                                        Kyoto, 604-8125, Japan
+                                    </address>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-outline shrink-0">phone_in_talk</span>
+<div>
+<p class="text-label-md font-label-md text-primary mb-1 uppercase tracking-tighter">INQUIRIES</p>
+<p class="text-on-surface-variant font-body-md">+81 (0) 75-555-0192</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-outline shrink-0">mail</span>
+<div>
+<p class="text-label-md font-label-md text-primary mb-1 uppercase tracking-tighter">ELECTRONIC MAIL</p>
+<p class="text-on-surface-variant font-body-md">concierge@deaku.com</p>
+</div>
+</div>
+</div>
+
+<div class="w-full h-48 rounded-lg overflow-hidden relative group">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist, high-contrast digital map interface showing a high-end district in Kyoto at night. The map utilizes a dark theme with deep blacks and charcoal grays, featuring golden-amber pin drops to indicate luxury locations. Subtle glowing lines represent major streets, creating a sense of sophisticated urban navigation consistent with a luxury boutique cafe brand." data-location="Kyoto, Japan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7dhO7k4pHbLquns4IjC13Zz9XvIBL5fNEmkO2kndXuDWil8RoUArIPsmYSEkhC4EB3I60qTStvDH3DLphhXYmsWi7SE5cuYYb4gMqYA8h25KUUfKf_PD1R6YbQYv9W89apXqzaErS6IbRXzugDIhRBmImwQ0N_qa0bWVVRVzQGBcdhecYRsOtxIbCSq6hS-OVAFPK397ir8GFGQOhsXd_5HnBuS7yvDXvAt3MQ0lk2ZMNE5mjAncSrQZO1vqCDdk5O5JMhGj8aB-Z"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-background/90 border border-primary/30 p-3 rounded-full flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+
+<section class="mt-section-gap grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="relative rounded-lg overflow-hidden aspect-[4/5] glass-panel inner-glow">
+<img class="w-full h-full object-cover" data-alt="A moody, high-contrast close-up shot of a single porcelain coffee cup resting on a wooden tray. The scene is illuminated by a single warm golden spotlight, creating dramatic chiaroscuro shadows and highlighting a delicate wisp of rising steam. The aesthetic is focused on sensory stillness, luxury, and artisan craftsmanship with a dark, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4B6uVxl5Ks6AGgkNhd9FUhJDpy5cIzkoAgc9ze9TyuGKfOuN7affR4HTNzZLXOzJCdBYagZRnf60ReXbVPNj_G_3J1OzVmMcK0WFbGXjgEnpq7KAts7bMy37EGPk3xqvXpvVpgnIVTp7-i4Tbj3HCL3ErSsuI7QAU0Yr58ji-E94cy2nZR3K3Fm0Dl02AH6wJfFYXYR1s6QPKU4vOFU-IvQmhCYH5JxFETsuVzHd00Og3l3G4jm-PXiI1-nKvDYcY3R49usZ22ies"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-60"></div>
+</div>
+<div class="space-y-stack-lg">
+<span class="text-label-md font-label-md text-primary tracking-[0.2em] mb-4 block">THE PHILOSOPHY</span>
+<h2 class="text-headline-lg font-headline-lg">A space for silence and scent.</h2>
+<p class="text-body-lg text-on-surface-variant italic">"We believe the best conversations happen in the quiet moments between sips. Our space is meticulously curated to be your sanctuary from the noise of the world."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-[1px] bg-primary"></div>
+<span class="text-label-md font-label-md text-on-surface">ARATA DEAKU, FOUNDER</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop flex flex-col items-center gap-stack-md bg-surface-container-lowest dark:bg-surface-dim border-t border-outline-variant/30">
+<div class="text-headline-sm font-headline-sm text-primary mb-2">Deaku</div>
+<div class="flex flex-wrap justify-center gap-stack-lg mb-4">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Press Kit</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a>
+</div>
+<div class="text-label-md font-label-md text-outline uppercase tracking-widest">
+            © 2024 DEAKU CAFE. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+</body></html>

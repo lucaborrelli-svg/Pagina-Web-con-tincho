@@ -1,0 +1,21 @@
+
+Escuela de Arte Multimedial Da Vinci
+Carrera: Analista de Sistemas.
+Materia: Produccion Web
+Trabajo: Parcial_1
+Profesor: Carlos Ferrer
+Alumnos: Martin Waltar y Luca Borrelli
+Cuatrimestre: 3er Cuatrimestre
+Año:2
+Turno:Tarde
+Comision: ACTAP
+
+
+Pasos para correr el proyecto:
+
+composer install.
+Copiar .env.example a .env y configurar DB_DATABASE, DB_USERNAME,
+DB_PASSWORD.
+php artisan key:generate.
+php artisan migrate --seed.
+php artisan serve.

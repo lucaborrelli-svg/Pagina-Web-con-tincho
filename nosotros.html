@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deaku - Our Story</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "secondary-fixed": "#e5e2e1",
+                  "outline": "#9b8f82",
+                  "secondary-fixed-dim": "#c9c6c5",
+                  "on-secondary-fixed-variant": "#474646",
+                  "secondary": "#c9c6c5",
+                  "tertiary-fixed-dim": "#c9c6c2",
+                  "on-error": "#690005",
+                  "secondary-container": "#4a4949",
+                  "on-surface": "#e5e2e1",
+                  "on-surface-variant": "#d2c4b7",
+                  "primary": "#eabf8d",
+                  "on-tertiary-container": "#383835",
+                  "outline-variant": "#4f453b",
+                  "surface-container": "#20201f",
+                  "surface-container-lowest": "#0e0e0e",
+                  "tertiary": "#c9c6c2",
+                  "surface-container-high": "#2a2a2a",
+                  "on-secondary-container": "#bab8b7",
+                  "surface-tint": "#eabf8d",
+                  "on-primary-container": "#4d320c",
+                  "inverse-on-surface": "#313030",
+                  "surface-dim": "#131313",
+                  "error-container": "#93000a",
+                  "error": "#ffb4ab",
+                  "background": "#131313",
+                  "primary-container": "#c19a6b",
+                  "on-primary": "#442b06",
+                  "surface": "#131313",
+                  "on-primary-fixed": "#2a1700",
+                  "inverse-primary": "#78582f",
+                  "surface-container-highest": "#353535",
+                  "surface-bright": "#393939",
+                  "primary-fixed-dim": "#eabf8d",
+                  "on-tertiary": "#31302d",
+                  "on-primary-fixed-variant": "#5e411a",
+                  "on-secondary-fixed": "#1c1b1b",
+                  "primary-fixed": "#ffddb7",
+                  "tertiary-fixed": "#e5e2dd",
+                  "on-secondary": "#313030",
+                  "on-background": "#e5e2e1",
+                  "surface-container-low": "#1c1b1b",
+                  "on-tertiary-fixed": "#1c1c19",
+                  "on-tertiary-fixed-variant": "#474743",
+                  "inverse-surface": "#e5e2e1",
+                  "on-error-container": "#ffdad6",
+                  "surface-variant": "#353535",
+                  "tertiary-container": "#a3a19c"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "spacing": {
+                  "margin-desktop": "64px",
+                  "gutter": "24px",
+                  "stack-lg": "32px",
+                  "stack-sm": "8px",
+                  "margin-mobile": "20px",
+                  "section-gap": "120px",
+                  "stack-md": "16px",
+                  "container-max": "1280px"
+          },
+          "fontFamily": {
+                  "headline-lg": ["Playfair Display"],
+                  "headline-xl": ["Playfair Display"],
+                  "headline-md": ["Playfair Display"],
+                  "headline-sm": ["Playfair Display"],
+                  "body-md": ["Manrope"],
+                  "headline-xl-mobile": ["Playfair Display"],
+                  "body-lg": ["Manrope"],
+                  "label-md": ["Manrope"]
+          },
+          "fontSize": {
+                  "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                  "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                  "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                  "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                  "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-card {
+      background: rgba(14, 14, 14, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .amber-inner-glow {
+      box-shadow: inset 0 1px 1px 0 rgba(234, 191, 141, 0.1);
+    }
+    .primary-border-button {
+      border: 1px solid #eabf8d;
+      background: transparent;
+      color: #e5e2e1;
+      transition: all 0.3s ease;
+    }
+    .primary-border-button:hover {
+      box-shadow: 0 0 15px rgba(234, 191, 141, 0.2);
+      background: rgba(234, 191, 141, 0.05);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary/30 selection:text-primary">
+
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-transparent backdrop-blur-md dark:bg-background/80">
+<div class="text-headline-sm font-headline-sm font-bold text-on-surface">Deaku</div>
+<nav class="hidden md:flex items-center gap-stack-lg">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="menu.html">Menu</a>
+<a class="text-label-md font-label-md text-primary border-b border-primary pb-1" href="nosotros.html">Our Story</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="contacto.html">Contact</a>
+</nav>
+<a class="primary-border-button px-6 py-2 rounded-DEFAULT text-label-md font-label-md uppercase tracking-wider" href="contacto.html">
+      Reservations
+    </a>
+</header>
+<main>
+
+<section class="relative h-screen flex flex-col justify-center items-center text-center px-margin-mobile overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/40 to-background z-10"></div>
+<img alt="Atmospheric Coffee Background" class="w-full h-full object-cover" data-alt="A moody, cinematic wide shot of a high-end, dimly lit coffee establishment. Wisps of steam rise gracefully from a perfectly crafted cup of espresso resting on a textured wooden tray. The scene is illuminated with low-key, chiaroscuro lighting, highlighting the rich mahogany tones and deep shadows of the space. Warm golden accents glint off metallic surfaces, evoking a sense of luxury, stillness, and sensory refinement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx92p0qtwQ2rh8-Wg6G0AsjC1NA4SwEKpBZmlPuGLUH8mXzCUSIdwSD1a3A7v92VL9P_H0EDBOD5wdhLsHDBsH_tY5McM6aRLXoYtvPc-em58NsbCPR8HuaXxhM1f6DU4L_-j8mvZgc3APDCPm8pvyM4SV-Ie4emzC9HJfzLq7Qf8g9Uzd3unOJSe2YQXrAAICByHauX31fpGVwtFnWl_m2fCdnc1UkozftO2uWoWecZye0NNgNtbr_mtSVLKRAKlHQoigxiRBAKS7"/>
+</div>
+<div class="relative z-20 max-w-4xl space-y-stack-md">
+<span class="text-label-md font-label-md uppercase tracking-[0.2em] text-primary">The Heritage</span>
+<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl leading-tight">Crafting Stillness <br/> in Every Sip</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">Discover the philosophy behind Deaku, where coffee is not just a drink, but a moment of quiet luxury and sensory intentionality.</p>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 opacity-60">
+<span class="text-label-md font-label-md uppercase tracking-widest">Scroll to explore</span>
+<span class="material-symbols-outlined text-primary animate-bounce">expand_more</span>
+</div>
+</section>
+
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 space-y-stack-md mb-stack-lg md:mb-0">
+<span class="text-label-md font-label-md text-primary uppercase tracking-widest">Origin Story</span>
+<h2 class="text-headline-lg font-headline-lg text-on-surface">The Highland Sanctuaries</h2>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+            Our journey begins in the mist-shrouded highlands, where volcanic soil and the perfect altitude create a unique terroir. We partner exclusively with sustainable, family-owned estates that prioritize the health of the soil and the dignity of the farmers.
+          </p>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+            Every bean is hand-selected at the peak of ripeness, ensuring that the inherent character of the origin—from citrus notes to deep chocolate undertones—is preserved with absolute integrity.
+          </p>
+<div class="pt-stack-md">
+<span class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/20 rounded-full text-label-md text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+              100% Ethical Sourcing
+            </span>
+</div>
+</div>
+<div class="md:col-span-7 grid grid-cols-2 gap-4">
+<div class="pt-12">
+<img class="w-full aspect-[3/4] object-cover rounded-lg glass-card" data-alt="A lush, cinematic close-up of vibrant red coffee cherries hanging from a branch in a high-altitude plantation. The background is a soft-focus blur of misty green mountains under a diffused, morning light. The lighting is natural and atmospheric, emphasizing the rich textures of the leaves and the dewy surface of the fruit, consistent with a high-end luxury coffee brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmo6ppEE2F89Sk2_WNPh1g9hTyTw6d5znyav9u0eJXHDDVUJdVMJqkPbi7THastZZ1s8QMFJxYzsoC6138KTzVwMFk95PcCrsJkrl0RW7Wz67bnhy1Cxe0Wf8RZ1dAzg-ZBy-FVoBXlN-RFBbgw8RK_0KsfB1URyKKP4tmm8Un0oQWk1pYs6vcgOFRka0yeHxQSJl99K4ZHTc7pzbADQyWforVjbCCrQ_TppgDojY99yafd1VXSiVZxZTBWVqhJOCJR6d57zJ_bHi0"/>
+</div>
+<div>
+<img class="w-full aspect-[3/4] object-cover rounded-lg glass-card" data-alt="A beautiful, high-contrast shot of sun-drenched coffee beans being sorted by hand by an artisan farmer. The lighting creates strong highlights and deep shadows (chiaroscuro), highlighting the tactile texture of the parchment-covered beans. The overall tone is moody and prestigious, focusing on the human element and craftsmanship involved in ethical coffee production." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0UICIZ3-lLcW6QoQyCs79MQpa8YB7eeR-st5zTcnLJgQMeq9IAwhmOmzqPfjRl9bhTfAoDTLsRNrwFJ8PGDxy7qbSwp9uOEuyzjbRtsLa1P3E_wTnigsSlK7Nn1we_7qTvBKDzGiETgEJ_o6AAUR8rZU14wkTz0jlqGaooXa-lajcVhjUF4Lz7pvS_MI32aNCN_DJQ-jf5GucusosV46oZTEqXDVlsn9Y4Wbm1V_DijVn4sJp_wtyS7Jn9yezGSGj-jbaDGpMLoVK"/>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-section-gap bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-section-gap">
+<h2 class="text-headline-lg font-headline-lg mb-4">The Alchemy of Roast</h2>
+<p class="text-body-md text-on-surface-variant max-w-xl mx-auto">We treat roasting as a delicate dialogue between heat and bean, unlocking complex aromatic profiles through precise, small-batch techniques.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-gutter h-auto md:h-[700px]">
+
+<div class="md:col-span-2 md:row-span-2 glass-card rounded-xl p-8 flex flex-col justify-end relative overflow-hidden group">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="A detailed, macro shot of dark roasted coffee beans inside a high-end industrial roaster. The glowing embers of the heat source create a warm, amber light that reflects off the oily surface of the beans. Wisps of blue-grey smoke curl around the beans, creating a sense of movement and mystery. The style is moody, ultra-high resolution, and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTfd1xUgftSi0yHBA-A45dfvqK9iwmFo-WIM3iMCW5DdlF6Mqg3Slom6F-8tl8DiTK8amwnX3yk6OUEjMRwEL8yo6U_c0dDNVhqV6wGPWniK2se_2QSnII7AtzKhG_0ATjzCbRGoIkrq49XghPBH4veh4zNTSt8BpeQo1GqT-0INxbnm-qFQMVXIJ5kyoZ1KQ25oKKkSHNdktdhf3v9BEtlnc2soE3pSzRNPluDKxTjd6_ANu0c-7bqqpHdqSe1m8j2tS9BfXVPy3m"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10">
+<h3 class="text-headline-md font-headline-md mb-2">Micro-Batch Precision</h3>
+<p class="text-body-md text-on-surface-variant">Each roast profile is meticulously mapped to respect the moisture content and density of the specific harvest.</p>
+</div>
+</div>
+
+<div class="md:col-span-2 glass-card rounded-xl p-8 flex items-center gap-6 amber-inner-glow">
+<div class="h-16 w-16 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl">thermometer</span>
+</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm">Temperature Mastery</h4>
+<p class="text-body-md text-on-surface-variant">We utilize advanced thermal profiling to ensure a clean, vibrant finish without bitterness.</p>
+</div>
+</div>
+
+<div class="md:col-span-1 glass-card rounded-xl p-8 flex flex-col justify-center text-center amber-inner-glow">
+<span class="text-headline-md font-headline-md text-primary mb-2">12:04</span>
+<p class="text-label-md font-label-md uppercase text-on-surface-variant">Average Roast Time</p>
+</div>
+
+<div class="md:col-span-1 glass-card rounded-xl p-8 flex flex-col justify-center text-center amber-inner-glow">
+<span class="text-headline-md font-headline-md text-primary mb-2">1°C</span>
+<p class="text-label-md font-label-md uppercase text-on-surface-variant">Precision Control</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<span class="text-label-md font-label-md text-primary uppercase tracking-widest">Our Artisans</span>
+<h2 class="text-headline-lg font-headline-lg">Meet Our Master Roasters</h2>
+</div>
+<p class="text-body-md text-on-surface-variant max-w-sm">The hands and palates that define the Deaku experience.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+<div class="space-y-stack-md text-center">
+<div class="aspect-[4/5] overflow-hidden rounded-lg glass-card amber-inner-glow">
+<img class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500" data-alt="A portrait of a male master roaster in a professional, dark-toned workshop. He wears a high-quality leather apron and is focused on smelling a sample of freshly roasted coffee beans in a cupping spoon. The lighting is soft and directional, casting elegant shadows that define his features. The atmosphere is quiet, professional, and sophisticated, reflecting a luxury craft environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT-jYsL3op4j9Y0bRXnsbjWkaJyaXzOoFxZtvpMkTrbc1FgC_963vPm1hRvXnbSe77yIkTdsm9IGH6VnviKWjPLclrAbB_uvTshgT_Z9-7DUMbmH3wxl01FJDvZHykXFyd5BQgjFwKWVVYosUC2MyBDtnH-vy9PWz1Q-ahcWZ5-pn58ZKAA6FLvgnX6b6FnudrY_HZrRrR4Vn9WH7sOE6OWdM3GOv_-INgGW6QrDmWZcZlbYTiCrGmQz0SExyj-IDxk4zt9GzKlkeH"/>
+</div>
+<div>
+<h3 class="text-headline-sm font-headline-sm">Julian Vance</h3>
+<p class="text-label-md font-label-md uppercase text-primary tracking-widest">Head of Roasting</p>
+<p class="mt-4 text-body-md text-on-surface-variant italic">"Coffee is a living thing; our job is to listen to what the bean wants to become."</p>
+</div>
+</div>
+
+<div class="space-y-stack-md text-center">
+<div class="aspect-[4/5] overflow-hidden rounded-lg glass-card amber-inner-glow">
+<img class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500" data-alt="A portrait of a female master roaster examining green coffee beans with intense concentration. She is in a modern, minimalist laboratory setting with warm wooden surfaces and subtle amber lighting. Her expression is one of calm expertise. The image captures the 'sensory stillness' of the brand, utilizing deep blacks and warm, focused light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw6LuKNervXsSUGWktVA0-H91DhdlRiN0CYGkwoJC3pe5xrFOFspwk2KIkP5eBJ36xl0X2vu30tndOXrEhGAHgDW-JkaAmC8a4XAaIw3NzO098DcQJnrH48zv5HaxtTBwNcE575SbNEsGfuK99d-fu2P_9v2cXy4599cenQDQJ7g4u2udBLAQ_P3Klu9TUjsXyGiCZLBHwVF22QfcuT5hMT3jivxaXNW-PEgMy3fVxdY_bzoBMUvcFgwulNc6mmOi537H3rNfzVat-"/>
+</div>
+<div>
+<h3 class="text-headline-sm font-headline-sm">Elena Thorne</h3>
+<p class="text-label-md font-label-md uppercase text-primary tracking-widest">Sensory Lead</p>
+<p class="mt-4 text-body-md text-on-surface-variant italic">"We look for the 'spark' in the cup—that perfect balance of acidity and sweetness."</p>
+</div>
+</div>
+
+<div class="space-y-stack-md text-center">
+<div class="aspect-[4/5] overflow-hidden rounded-lg glass-card amber-inner-glow">
+<img class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500" data-alt="A portrait of a senior male roaster with years of experience, shown in a moody workshop setting. He is leaning against a vintage roasting machine, with soft light catching the edges of his face and clothes. The aesthetic is one of classic luxury, quiet confidence, and heritage. The color palette is dominated by dark obsidian tones and warm golden light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgIHilugN_USgLhaA-kaRIJkOJzzrQtErYmcyRX8Fb7ZV6V8YGehVVpmU23Mtn6X-6krclOGfT8JbvQawT91DmT70CSjlnIP-QxATqa_47c6kxilR6E7Z20Y4KqZvP_7sSd86F2uWM3uL1nuMsoeQIjxLR31g0f_efVK0rB7M2MyaIVdWXXCMkTjvSxwnvR119fNMVk6FViRT_jvpig45vJxfr8v2W_Ffv2-QrM1x3Mc5VD3bd8b_97d48i_WFwYjAvxkza7f5MGoq"/>
+</div>
+<div>
+<h3 class="text-headline-sm font-headline-sm">Marcus Grey</h3>
+<p class="text-label-md font-label-md uppercase text-primary tracking-widest">Heritage Expert</p>
+<p class="mt-4 text-body-md text-on-surface-variant italic">"Thirty years of roasting has taught me that patience is the most important ingredient."</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-section-gap px-margin-mobile text-center">
+<div class="max-w-2xl mx-auto glass-card p-12 rounded-xl amber-inner-glow">
+<h2 class="text-headline-md font-headline-md mb-6">Experience the Craft</h2>
+<p class="text-body-md text-on-surface-variant mb-10 leading-relaxed">Join us for a guided cupping session or visit our flagship cafe to taste the results of our dedication.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="primary-border-button px-8 py-3 rounded-DEFAULT text-label-md font-label-md uppercase tracking-widest">Book a Tasting</button>
+<button class="text-on-surface hover:text-primary transition-colors text-label-md font-label-md uppercase tracking-widest flex items-center gap-2 group">
+            Our Menu <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop flex flex-col items-center gap-stack-md bg-surface-container-lowest dark:bg-surface-dim border-t border-outline-variant/30">
+<div class="text-headline-sm font-headline-sm text-primary mb-4">Deaku</div>
+<div class="flex flex-wrap justify-center gap-stack-lg mb-8">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Press Kit</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a>
+</div>
+<div class="flex gap-stack-md mb-8">
+<a class="h-10 w-10 flex items-center justify-center rounded-full border border-outline-variant/30 text-on-surface-variant hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="h-10 w-10 flex items-center justify-center rounded-full border border-outline-variant/30 text-on-surface-variant hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+</div>
+<p class="text-label-md font-label-md text-on-surface-variant opacity-60">© 2024 DEAKU CAFE. ALL RIGHTS RESERVED.</p>
+</footer>
+</body></html>

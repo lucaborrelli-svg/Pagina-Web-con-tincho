@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Deaku - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#e5e2e1",
+                        "outline": "#9b8f82",
+                        "secondary-fixed-dim": "#c9c6c5",
+                        "on-secondary-fixed-variant": "#474646",
+                        "secondary": "#c9c6c5",
+                        "tertiary-fixed-dim": "#c9c6c2",
+                        "on-error": "#690005",
+                        "secondary-container": "#4a4949",
+                        "on-surface": "#e5e2e1",
+                        "on-surface-variant": "#d2c4b7",
+                        "primary": "#eabf8d",
+                        "on-tertiary-container": "#383835",
+                        "outline-variant": "#4f453b",
+                        "surface-container": "#20201f",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary": "#c9c6c2",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-container": "#bab8b7",
+                        "surface-tint": "#eabf8d",
+                        "on-primary-container": "#4d320c",
+                        "inverse-on-surface": "#313030",
+                        "surface-dim": "#131313",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "primary-container": "#c19a6b",
+                        "on-primary": "#442b06",
+                        "surface": "#131313",
+                        "on-primary-fixed": "#2a1700",
+                        "inverse-primary": "#78582f",
+                        "surface-container-highest": "#353535",
+                        "surface-bright": "#393939",
+                        "primary-fixed-dim": "#eabf8d",
+                        "on-tertiary": "#31302d",
+                        "on-primary-fixed-variant": "#5e411a",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "primary-fixed": "#ffddb7",
+                        "tertiary-fixed": "#e5e2dd",
+                        "on-secondary": "#313030",
+                        "on-background": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary-fixed": "#1c1c19",
+                        "on-tertiary-fixed-variant": "#474743",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#353535",
+                        "tertiary-container": "#a3a19c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "20px",
+                        "section-gap": "120px",
+                        "stack-md": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-md": ["Manrope"],
+                        "headline-xl-mobile": ["Playfair Display"],
+                        "body-lg": ["Manrope"],
+                        "label-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(32, 32, 31, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .btn-primary {
+            border: 1px solid #eabf8d;
+            background: transparent;
+            color: #e5e2e1;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            box-shadow: 0 0 15px rgba(234, 191, 141, 0.3);
+            background: rgba(234, 191, 141, 0.05);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(234, 191, 141, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-transparent backdrop-blur-md dark:bg-background/80">
+<div class="text-headline-sm font-headline-sm font-bold text-on-surface">Deaku</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-label-md font-label-md text-primary border-b border-primary pb-1" href="index.html">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-all duration-300" href="menu.html">Menu</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-all duration-300" href="nosotros.html">Our Story</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-all duration-300" href="contacto.html">Contact</a>
+</div>
+<a class="px-6 py-2 border border-primary text-primary text-label-md font-label-md rounded-lg hover:bg-primary/10 transition-all duration-300" href="contacto.html">
+            Reservations
+        </a>
+</nav>
+<main>
+
+<section class="relative min-h-screen flex items-center pt-20 px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center z-10 w-full max-w-container-max mx-auto">
+<div class="space-y-stack-md">
+<p class="text-primary text-label-md font-label-md tracking-widest">EST. 2024</p>
+<h1 class="text-headline-xl-mobile md:text-headline-xl font-headline-xl leading-tight text-white">
+                        Luxury <br/> <span class="italic font-normal">in Every Sip</span>
+</h1>
+<p class="max-w-md text-on-surface-variant text-body-lg font-body-lg">
+                        Experience the art of artisanal coffee in a space designed for quiet stillness and sensory indulgence. Hand-crafted, ethically sourced, and perfectly roasted.
+                    </p>
+<div class="pt-stack-md flex gap-stack-md">
+<button class="btn-primary px-8 py-3 rounded-lg text-label-md font-label-md">Explore Menu</button>
+<button class="text-on-surface hover:text-primary transition-colors text-label-md font-label-md underline underline-offset-8">Our Process</button>
+</div>
+</div>
+<div class="relative flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[500px]">
+<img alt="Luxury Coffee" class="w-full aspect-square object-cover rounded-full border-[12px] border-surface-container shadow-2xl" data-alt="A cinematic, high-contrast photograph of a ceramic espresso cup on a rustic wooden tray. Soft, wispy steam rises from the dark coffee, illuminated by a warm, golden spotlight that mimics the morning sun. The background is deep obsidian, creating a moody, chiaroscuro effect that emphasizes the rich textures of the ceramic and wood. The overall aesthetic is one of quiet luxury and artisanal craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj0f9zvjaf5wbJ3bMKBGesSik8Vy5lhF_LWBJLOrI0VVDD26P2hAxzYK5cksedPGZ2fukzPC6_UQyOhZz8oX8aQSYLKr2wzjOkJeMIKPiiskzGMwFOV25G9cvCKR4fsyvlx-YUF4Jll-OJsh3QrMlYiwfOrV8LaT2K3GssyrURPp_9YtAtb0R9BB2eQEUgmKC_NzyemYNSFX8PaSmt3NFD7xUCzMJPb-7RbwLvWqEeMWH3QKSLBUUY5fy3sovmJuRqCT4HtIJyXxJd"/>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-xl hidden md:block">
+<span class="text-primary text-headline-sm font-headline-sm">4.9</span>
+<p class="text-label-md font-label-md">Customer Rating</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="absolute top-1/4 right-0 w-96 h-96 bg-primary/5 blur-[120px] rounded-full pointer-events-none"></div>
+</section>
+
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto text-center space-y-stack-lg">
+<h2 class="text-headline-lg font-headline-lg text-white mb-stack-lg">About Our Cafe</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-stack-lg">
+
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center text-center transition-transform hover:-translate-y-2">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="coffee_bean">coffee</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-white mb-stack-sm">Signature Brews</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Discover our exclusive collection of single-origin beans roasted to perfection daily.</p>
+</div>
+
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center text-center transition-transform hover:-translate-y-2">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="menu_book">menu_book</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-white mb-stack-sm">About Our Cafe</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">A journey through taste, founded on the principles of stillness and exceptional quality.</p>
+</div>
+
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center text-center transition-transform hover:-translate-y-2">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="celebration">celebration</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-white mb-stack-sm">Special Events</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">From cupping sessions to live jazz evenings, we curate moments that inspire.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-section-gap items-center">
+<div class="relative order-2 lg:order-1">
+<div class="relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Barista at work" class="w-full h-full object-cover" data-alt="A skilled barista's hands seen in a focused, low-depth-of-field shot. They are meticulously pouring steamed milk into a ceramic cup to create intricate latte art. The lighting is moody and focused, with warm amber tones reflecting off the polished wooden espresso counter. The background is a soft blur of a high-end cafe environment, filled with textures of dark wood and brushed metal, maintaining a sophisticated and artisanal mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwnF-ugnvX5NlVP0Su5IY4_1oXnljciOe1uTXfPmaiRp_fbpJEYiKNLvvbHvVsJa8ZW8PJoi970gmsF-Ddgv-dMVKVzKIEY0O6L5VGlYvbpn8C4PNGmk-Xig0uviObu-CLAofd_1u9WAkwhKMEZcETk-dCMlyQ3w0WWZiL7fYsewK5nkLcu8MRlx_9JqIlIfauQAmqw8-hBW478Zx2mhCVD2jI-cwAb_9SV5LiuvFbX1HT-Q4DzWapHmf5GRrY96J_ILybxC_dNntM"/>
+</div>
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl"></div>
+</div>
+<div class="space-y-stack-md order-1 lg:order-2">
+<p class="text-primary text-label-md font-label-md tracking-widest">CRAFTMANSHIP</p>
+<h2 class="text-headline-lg font-headline-lg text-white">Degfast Vern's</h2>
+<p class="text-on-surface-variant text-body-lg font-body-lg">
+                        Our master baristas, led by the visionary Vern, approach every cup as a masterpiece. Through precise temperature control and calculated extraction times, we unlock the full sensory potential of every bean.
+                    </p>
+<div class="pt-stack-md">
+<button class="btn-primary px-8 py-3 rounded-lg text-label-md font-label-md">Meet the Team</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container">
+<div class="max-w-container-max mx-auto text-center mb-stack-lg">
+<p class="text-primary text-label-md font-label-md tracking-widest mb-4">VOICES</p>
+<h2 class="text-headline-lg font-headline-lg text-white">Testimonials</h2>
+</div>
+<div class="max-w-4xl mx-auto">
+<div class="relative glass-card p-12 md:p-20 rounded-2xl text-center">
+<span class="material-symbols-outlined text-primary text-6xl opacity-30 absolute top-10 left-10" data-icon="format_quote">format_quote</span>
+<p class="text-headline-sm font-headline-sm italic text-on-surface mb-stack-lg relative z-10 leading-relaxed">
+                        "The most intentional coffee experience I've had. The atmosphere is as carefully crafted as the brew itself. A true sanctuary in the city."
+                    </p>
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-full bg-outline-variant mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="person">person</span>
+</div>
+<h4 class="text-label-md font-label-md text-primary">Julian Thorne</h4>
+<p class="text-on-surface-variant text-label-md font-label-md opacity-60">Design Critic</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop flex flex-col items-center gap-stack-md bg-surface-container-lowest dark:bg-surface-dim border-t border-outline-variant/30">
+<div class="text-headline-sm font-headline-sm text-primary font-bold">DEAKU</div>
+<div class="flex flex-wrap justify-center gap-stack-md my-stack-sm">
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Press Kit</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a>
+</div>
+<p class="text-label-md font-label-md text-on-surface-variant opacity-50 mt-4">
+                © 2024 DEAKU CAFE. ALL RIGHTS RESERVED.
+            </p>
+</footer>
+</main>
+</body></html>
